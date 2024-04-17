@@ -41,12 +41,15 @@
 
 > Next, choose the sub-section within the previously chosen area to narrow down the location of the cursor.
 > Once the refined section is chosen, the mouse cursor will move horizontally, then vertically by itself. Blink your eye to pick your desired cursor location.   
-![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/fc4ef0ea-3ef6-4273-bf58-1427527d1efa)
+![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/fc4ef0ea-3ef6-4273-bf58-1427527d1efa)<br>
 
-> Then, choose the click button option (left button click, double click, middle button click, right button click OR drag the mouse cursor over).
+> Then, choose the click button option (left button click, double click, middle button click, right button click OR drag the mouse cursor over from one location to another).<br>
 ![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/c0331d2a-cfa0-419f-a23d-506888ad3866)
 
 > ### Keyboard:
+> Once the keyboard icon is chosen, wait for a bit to have the keyboard panel to show up as below:
+![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/9ef8d91a-f023-4d33-8fe9-f4e3a3334160)
+> The available keys are highlighted two columns at a time, then one of the two columns and finally an individual key.
 
 ## Quick Demo
 https://github.com/mushroom-mnd/mushroom/assets/166742167/5b8de5de-77e8-47c9-8c0a-50f60dd38706
