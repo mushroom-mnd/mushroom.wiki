@@ -12,12 +12,28 @@
 
 ### High-level User guide:
   
-  <img width="40" alt="0" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/4cdafd85-9ff3-4e45-b9b4-9da13600bffd">
-  To minimize the application bar, eye blinking when this icon is highlighted.
-  To bring the application bar back, eye blinking again.
+  
+  To minimize the application bar, blink your eyes when this icon <img width="40" alt="0" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/4cdafd85-9ff3-4e45-b9b4-9da13600bffd"> is highlighted. <br>
+  To bring the application bar back, blink your eyes again. <br><br>
 
-  <img width="34" alt="1" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/6657456f-c138-4aeb-a5ae-a667bf4e022b">
-  To move your mouse cursor, eye blinking when this icon is highlighted
+  
+  To move your mouse cursor, blink your eyes when this icon <img width="34" alt="1" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/6657456f-c138-4aeb-a5ae-a667bf4e022b"> is highlighted <br>
+
+  To open keyboard panel, blink your eyes when this icon 
+<img width="36" alt="2" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/64b3c297-b147-4139-a374-6683a43552f7">
+ is highlighted <br>
+
+  To open your favorite applications/web links, blink your eyes when this icon 
+<img width="32" alt="3" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/a8a2ff38-6895-4060-a7eb-4bbd530d1624">
+ is highlighted <br> 
+
+  To use popular key pads, blink your eyes when this icon 
+<img width="32" alt="4" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/2b69e476-a324-4791-9222-ed6d66d082d1">
+ is highlighted <br> 
+
+  To close this application, blink your eyes when this icon 
+<img width="36" alt="5" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/2be9c7d5-35aa-4665-b279-a8abad3bd341">
+ is highlighted <br> 
   
 ### Troubleshooting:
   If you get an error of web camera not found, check the Camera privacy setting in Windows and make sure the web camera setting is enabled.
