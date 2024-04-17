@@ -5,8 +5,10 @@ Installation Requirement
   - Any Windows OS
 
 Installation steps:
-  Step 1) Download mushroom.zip and unzip the this file to your PC.
-  Step 2) Execute mushroom.exe
+  1. Go to: https://github.com/mushroom-mnd/mushroom/releases/tag/mushroom
+  2. Click 'mushroom.zip' to download to your PC
+  3. Unzip mushroom.zip file
+  4. Run mushroom.exe
 
 High-level User guide:
   To minimize the application bar, eye blinking when icon is highlighted
