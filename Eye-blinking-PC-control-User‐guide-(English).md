@@ -12,7 +12,6 @@
 
 ### High-level User guide:
   
-  
   To minimize the application bar, blink your eyes when this icon <img width="40" alt="0" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/4cdafd85-9ff3-4e45-b9b4-9da13600bffd"> is highlighted. <br>
   To bring the application bar back, blink your eyes again. <br><br>
 
@@ -35,6 +34,9 @@
 <img width="36" alt="5" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/2be9c7d5-35aa-4665-b279-a8abad3bd341">
  is highlighted <br> 
   
+https://github.com/mushroom-mnd/mushroom/assets/166742167/5b8de5de-77e8-47c9-8c0a-50f60dd38706
+
 ### Troubleshooting:
+
   If you get an error of web camera not found, check the Camera privacy setting in Windows and make sure the web camera setting is enabled.
 
