@@ -33,8 +33,8 @@
   To close this application, blink your eyes when this icon 
 <img width="36" alt="5" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/2be9c7d5-35aa-4665-b279-a8abad3bd341">
  is highlighted <br> 
-  
-> ### Mouse Cursor icon:
+<br>  
+> ## Mouse Cursor icon:
 > Once the mouse cursor icon is chosen, you have an option to choose which of the four sections (upper-left, upper-right, lower-left, lower-right) that the cursor should be on. If you made a mistake, you can choose this Go back to main menu icon <img width="36" alt="9" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/ae29a411-f87a-42dd-a0f6-9e91e7b9a3f1"> to start over again.
 
 ![Untitled](https://github.com/mushroom-mnd/mushroom/assets/166742167/ef519c4f-ef6f-4595-898a-c1c78d74576c)
@@ -45,44 +45,47 @@
 
 > Then, choose the click button option (left button click, double click, middle button click, right button click OR drag the mouse cursor over from one location to another).<br>
 ![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/c0331d2a-cfa0-419f-a23d-506888ad3866)
-
-> ### Keyboard icon:
+<br>
+> ## Keyboard icon:
 > Once the keyboard icon is chosen, wait for a bit to have the keyboard panel to show up as below: The available keys are highlighted two columns at a time, then one of the two columns and finally an individual key. <br>
 ![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/9ef8d91a-f023-4d33-8fe9-f4e3a3334160)
 
 If you need to pick an non-alphabet key, choose the numeric-symbol icon. A different keyboard panel will shown. <br>
 <img width="32" alt="33" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/c9659729-2ad4-4f1a-a016-713888cf7d0d">
-
-### Favorite icon:
-> Once the favorite icon is chosen, you have an option to  choose which favorite weblink or application to launch. <br>
+<br>
+> ## Favorite icon:
+> Once the favorite icon is chosen, you have an option to choose which favorite weblink or application to launch. <br>
 ![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/5b80e363-f31a-445f-b6d4-a0fe1ef8429a)
 > You may edit the config.txt file to update the location of the web link nor application (i.e. wechat, line, whatsapp etc). You may also replace the png file under images folder (for favorite images, they are 24.png to 32.png). The image file is in png format of 64 x 64 pixels.  
+<br>
+> config.txt: <br>
+> FAVOR_1 = https://facebook.com <br>
+> FAVOR_2 === https://youtube.com <br>
+> ...
+<br><br>
 
-config.txt:
-FAVOR_1 === https://facebook.com
-FAVOR_2 === https://youtube.com
-...
-
-### Hotkey icon:
-
-### Configuration:
+> ## Configuration:
 > You may adjust the configuration in the config.txt file to meet your need. The following are the available options:
 > In config.txt
 > SCROLL_DELAY default value is 1 second. This is how long the icon will highlight until the next icon in seconds.
->> SCROLL_DELAY === 1   
+>> SCROLL_DELAY = 1 <br>  
 > EYE_CLOSED_COUNTER default value is 2 seconds. This is how long your eyes needs to blinked (closed).
->> EYE_CLOSED_COUNTER === 2
-CURSOR_MOVE_SPEED === 11
-ENABLE_KEYBOARD_OPTION === 0
-ENABLE_FAVOR_OPTION === 0
-ENABLE_HOTKEY_OPTION === 0
+>> EYE_CLOSED_COUNTER = 2
+> CURSOR_MOVE_SPEED default value is 11 pixel per seconds. This is to defined how fast the cursor move at cursor location selection.
+>> CURSOR_MOVE_SPEED = 11
+> ENABLE_KEYBOARD_OPTION default value is 1 (enabled). If this set to 0, the keyboard panel option will be disabled.
+>> ENABLE_KEYBOARD_OPTION = 1
+> ENABLE_FAVOR_OPTION default value is 1 (enabled). If this set to 0, the favorite option will be disabled.
+>> ENABLE_FAVOR_OPTION = 1
+> ENABLE_HOTKEY_OPTION default value is 1 (enabled). If this set to 0, the hotkey option will be disabled.
+ENABLE_HOTKEY_OPTION = 1
 ENABLE_CLOSE_APPLICATION_OPTION === 0
 FAVOR_1 === https://facebook.com
 FAVOR_2 === https://youtube.com
+<br><br>
 ## Quick Demo
 https://github.com/mushroom-mnd/mushroom/assets/166742167/5b8de5de-77e8-47c9-8c0a-50f60dd38706
 
-### Troubleshooting:
-
+## Troubleshooting:
   If you get an error of web camera not found, check the Camera privacy setting in Windows and make sure the web camera setting is enabled.
 
