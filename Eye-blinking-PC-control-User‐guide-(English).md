@@ -33,7 +33,11 @@
   To close this application, blink your eyes when this icon 
 <img width="36" alt="5" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/2be9c7d5-35aa-4665-b279-a8abad3bd341">
  is highlighted <br> 
-<br>  
+<br>
+
+## Quick Demo
+https://github.com/mushroom-mnd/mushroom/assets/166742167/5b8de5de-77e8-47c9-8c0a-50f60dd38706
+  
 > ## Mouse Cursor icon:
 > Once the mouse cursor icon is chosen, you have an option to choose which of the four sections (upper-left, upper-right, lower-left, lower-right) that the cursor should be on. If you made a mistake, you can choose this Go back to main menu icon <img width="36" alt="9" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/ae29a411-f87a-42dd-a0f6-9e91e7b9a3f1"> to start over again.
 
@@ -80,11 +84,10 @@ If you need to pick an non-alphabet key, choose the numeric-symbol icon <img wid
 > FAVOR_1 = https://facebook.com<br>
 > FAVOR_2 = https://youtube.com
 <br><br>
-## Quick Demo
-https://github.com/mushroom-mnd/mushroom/assets/166742167/5b8de5de-77e8-47c9-8c0a-50f60dd38706
-
+ 
 ## Troubleshooting:
   If you get an error of web camera not found, check the Camera privacy setting in Windows and make sure the web camera setting is enabled.
+> To control your phone from the PC, you may use any existing built-in phone applications such for "screen mirroring" or other 3rd party software. 
   
 ## Contact:
   Source codes for this project is available at: https://github.com/mushroom-mnd/mushroom/. 
