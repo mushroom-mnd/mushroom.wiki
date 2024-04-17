@@ -45,7 +45,6 @@
 
 > Then, choose the click button option (left button click, double click, middle button click, right button click OR drag the mouse cursor over from one location to another).<br>
 ![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/c0331d2a-cfa0-419f-a23d-506888ad3866)
-<br>
 > ## Keyboard icon:
 > Once the keyboard icon is chosen, wait for a bit to have the keyboard panel to show up as below: The available keys are highlighted two columns at a time, then one of the two columns and finally an individual key. <br>
 ![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/9ef8d91a-f023-4d33-8fe9-f4e3a3334160)
