@@ -13,7 +13,7 @@
 ### High-level User guide:
   
   To minimize the application bar, blink your eyes when this icon <img width="40" alt="0" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/4cdafd85-9ff3-4e45-b9b4-9da13600bffd"> is highlighted. <br>
-  To bring the application bar back, blink your eyes again. <br><br>
+  To bring the application bar back to the screen, blink your eyes TWICE again. <br><br>
 
   
   To move your mouse cursor, blink your eyes when this icon <img width="34" alt="1" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/6657456f-c138-4aeb-a5ae-a667bf4e022b"> is highlighted <br>
@@ -34,6 +34,21 @@
 <img width="36" alt="5" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/2be9c7d5-35aa-4665-b279-a8abad3bd341">
  is highlighted <br> 
   
+> ### Mouse Cursor:
+> Once the mouse cursor icon is chosen, you have an option to choose which of the four sections (upper-left, upper-right, lower-left, lower-right) that the cursor should be on. If you made a mistake, you can choose this Go back to main menu icon <img width="36" alt="9" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/ae29a411-f87a-42dd-a0f6-9e91e7b9a3f1"> to start over again.
+
+![Untitled](https://github.com/mushroom-mnd/mushroom/assets/166742167/ef519c4f-ef6f-4595-898a-c1c78d74576c)
+
+> Next, choose the sub-section within the previously chosen area to narrow down the location of the cursor.
+> Once the refined section is chosen, the mouse cursor will move horizontally, then vertically by itself. Blink your eye to pick your desired cursor location.   
+![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/fc4ef0ea-3ef6-4273-bf58-1427527d1efa)
+
+> Then, choose the click button option (left button click, double click, middle button click, right button click OR drag the mouse cursor over).
+![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/c0331d2a-cfa0-419f-a23d-506888ad3866)
+
+> ### Keyboard:
+
+## Quick Demo
 https://github.com/mushroom-mnd/mushroom/assets/166742167/5b8de5de-77e8-47c9-8c0a-50f60dd38706
 
 ### Troubleshooting:
