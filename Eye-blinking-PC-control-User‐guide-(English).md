@@ -44,43 +44,41 @@
 ![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/fc4ef0ea-3ef6-4273-bf58-1427527d1efa)<br>
 
 > Then, choose the click button option (left button click, double click, middle button click, right button click OR drag the mouse cursor over from one location to another).<br>
-![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/c0331d2a-cfa0-419f-a23d-506888ad3866)
+![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/c0331d2a-cfa0-419f-a23d-506888ad3866)<br><br>
 > ## Keyboard icon:
 > Once the keyboard icon is chosen, wait for a bit to have the keyboard panel to show up as below: The available keys are highlighted two columns at a time, then one of the two columns and finally an individual key. <br>
 ![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/9ef8d91a-f023-4d33-8fe9-f4e3a3334160)
 
-If you need to pick an non-alphabet key, choose the numeric-symbol icon. A different keyboard panel will shown. <br>
-<img width="32" alt="33" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/c9659729-2ad4-4f1a-a016-713888cf7d0d">
+If you need to pick an non-alphabet key, choose the numeric-symbol icon <img width="32" alt="33" src="https://github.com/mushroom-mnd/mushroom/assets/166742167/c9659729-2ad4-4f1a-a016-713888cf7d0d">. A different keyboard panel will shown. <br>
 <br>
 > ## Favorite icon:
 > Once the favorite icon is chosen, you have an option to choose which favorite weblink or application to launch. <br>
-![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/5b80e363-f31a-445f-b6d4-a0fe1ef8429a)
-> You may edit the config.txt file to update the location of the web link nor application (i.e. wechat, line, whatsapp etc). You may also replace the png file under images folder (for favorite images, they are 24.png to 32.png). The image file is in png format of 64 x 64 pixels.  
-<br>
+![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/5b80e363-f31a-445f-b6d4-a0fe1ef8429a)<br>
+> You may edit the config.txt file to update the location of the web link nor application (i.e. wechat, line, whatsapp etc). You may also replace the png file under images folder (for favorite images, they are 24.png to 32.png). The image file is in png format of 64 x 64 pixels.<br>
 > config.txt: <br>
 > FAVOR_1 = https://facebook.com <br>
-> FAVOR_2 === https://youtube.com <br>
-> ...
-<br><br>
+> FAVOR_2 = https://youtube.com <br>
+> ...<br><br>
 
 > ## Configuration:
 > You may adjust the configuration in the config.txt file to meet your need. The following are the available options:
 > In config.txt
-> SCROLL_DELAY default value is 1 second. This is how long the icon will highlight until the next icon in seconds.
->> SCROLL_DELAY = 1 <br>  
-> EYE_CLOSED_COUNTER default value is 2 seconds. This is how long your eyes needs to blinked (closed).
->> EYE_CLOSED_COUNTER = 2
-> CURSOR_MOVE_SPEED default value is 11 pixel per seconds. This is to defined how fast the cursor move at cursor location selection.
->> CURSOR_MOVE_SPEED = 11
-> ENABLE_KEYBOARD_OPTION default value is 1 (enabled). If this set to 0, the keyboard panel option will be disabled.
->> ENABLE_KEYBOARD_OPTION = 1
-> ENABLE_FAVOR_OPTION default value is 1 (enabled). If this set to 0, the favorite option will be disabled.
->> ENABLE_FAVOR_OPTION = 1
-> ENABLE_HOTKEY_OPTION default value is 1 (enabled). If this set to 0, the hotkey option will be disabled.
-ENABLE_HOTKEY_OPTION = 1
-ENABLE_CLOSE_APPLICATION_OPTION === 0
-FAVOR_1 === https://facebook.com
-FAVOR_2 === https://youtube.com
+> SCROLL_DELAY default value is 1 second. This is how long the icon will highlight until the next icon in seconds.<br>
+> SCROLL_DELAY = 1<br><br>
+> EYE_CLOSED_COUNTER default value is 2 seconds. This is how long your eyes needs to blinked (closed).<br>
+> EYE_CLOSED_COUNTER = 2<br><br>
+> CURSOR_MOVE_SPEED default value is 11 pixel per seconds. This is to defined how fast the cursor move at cursor location selection.<br>
+> CURSOR_MOVE_SPEED = 11<br><br>
+> ENABLE_KEYBOARD_OPTION default value is 1 (enabled). If this set to 0, the keyboard panel option will be disabled.<br>
+> ENABLE_KEYBOARD_OPTION = 1<br><br>
+> ENABLE_FAVOR_OPTION default value is 1 (enabled). If this set to 0, the favorite option will be disabled.<br>
+> ENABLE_FAVOR_OPTION = 1<br><br>
+> ENABLE_HOTKEY_OPTION default value is 1 (enabled). If this set to 0, the hotkey option will be disabled.<br>
+> ENABLE_HOTKEY_OPTION = 1<br><br>
+> ENABLE_CLOSE_APPLICATION_OPTION default value is 1 (enabled). If this set to 0, closing this application option will be disabled.<br>
+> ENABLE_CLOSE_APPLICATION_OPTION = 0<br>
+> FAVOR_1 = https://facebook.com<br>
+> FAVOR_2 = https://youtube.com
 <br><br>
 ## Quick Demo
 https://github.com/mushroom-mnd/mushroom/assets/166742167/5b8de5de-77e8-47c9-8c0a-50f60dd38706
