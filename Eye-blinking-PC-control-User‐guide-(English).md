@@ -85,4 +85,7 @@ https://github.com/mushroom-mnd/mushroom/assets/166742167/5b8de5de-77e8-47c9-8c0
 
 ## Troubleshooting:
   If you get an error of web camera not found, check the Camera privacy setting in Windows and make sure the web camera setting is enabled.
-
+  
+## Contact:
+  Source codes for this project is available at: https://github.com/mushroom-mnd/mushroom/. 
+  Should you need any further support, you may email me at caodongbuddhist@gmail.com
