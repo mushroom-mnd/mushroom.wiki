@@ -88,7 +88,10 @@ If you need to pick an non-alphabet key, choose the numeric-symbol icon <img wid
 ## Troubleshooting:
   If you get an error of web camera not found, check the Camera privacy setting in Windows and make sure the web camera setting is enabled.
 > To control your phone from the PC, you may use any existing built-in phone applications such for "screen mirroring" or other 3rd party software. 
-  
+> If you have Microsoft Defender SmartScreen enabled, you might see a warning box similar to below to prevent an unrecognized app from starting. You may click "More info" and then click "Run anyway"
+![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/935a661f-ac39-4fdc-9add-c133fa9c34f6)
+![Capture](https://github.com/mushroom-mnd/mushroom/assets/166742167/a3fe43c7-eab1-4498-a5f7-26b5006ae53e)
+
 ## Contact:
   Source codes for this project is available at: https://github.com/mushroom-mnd/mushroom/. 
   Should you need any further support, you may email me at caodongbuddhist@gmail.com
